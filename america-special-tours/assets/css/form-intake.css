@@ -1,0 +1,6 @@
+[data-intake-journey] { margin-bottom: 28px; }
+[data-intake-idea-note] { margin-top: 24px; }
+[data-journey-idea][hidden] { display: none; }
+[data-travel-inquiry] .form-section { padding-block: 24px; }
+[data-travel-inquiry] .form-grid { gap: 18px; }
+[data-travel-inquiry] textarea { min-height: 150px; }
