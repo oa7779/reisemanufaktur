@@ -1,1 +1,0 @@
-document.addEventListener("submit",t=>{var e=t.target;"post"===e.method&&(e.dataset.submitted?t.preventDefault():e.dataset.submitted="1")}),window.addEventListener("pageshow",t=>{t.persisted&&document.querySelectorAll("form[data-submitted]").forEach(t=>{delete t.dataset.submitted})});
