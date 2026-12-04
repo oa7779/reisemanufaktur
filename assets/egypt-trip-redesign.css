@@ -557,3 +557,404 @@ body.egypt-trip-page header .stage-container .sticky-wrapper.is-sticky .top-row 
     transition: none !important;
   }
 }
+
+.egypt-trip-page .stage-big .hero-kicker {
+  margin: 0 0 20px;
+  color: #e4c28b;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.egypt-trip-page .stage-big .hero-deck {
+  max-width: 760px;
+  margin: 24px auto 0;
+  color: rgba(255, 250, 240, 0.92);
+  font-size: clamp(17px, 1.65vw, 22px);
+  line-height: 1.65;
+  text-wrap: pretty;
+}
+
+.egypt-trip-page .stage-big h1 {
+  font-size: clamp(3.2rem, 7vw, 6.7rem);
+}
+
+.egypt-trip-page .egypt-editorial {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(72px, 10vw, 144px) clamp(20px, 6vw, 88px);
+  color: #f5efe5;
+  background:
+    radial-gradient(ellipse at 92% 10%, rgba(201, 157, 94, 0.18), transparent 28%),
+    linear-gradient(132deg, #10282d 0%, #17363a 54%, #10262c 100%);
+  isolation: isolate;
+}
+
+.egypt-trip-page .egypt-editorial::before {
+  position: absolute;
+  z-index: -1;
+  top: -260px;
+  right: -210px;
+  width: 660px;
+  height: 660px;
+  border: 1px solid rgba(226, 196, 145, 0.14);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 34px rgba(226, 196, 145, 0.025),
+    0 0 0 80px rgba(226, 196, 145, 0.02);
+  content: "";
+}
+
+.egypt-trip-page .editorial-heading,
+.egypt-trip-page .editorial-grid,
+.egypt-trip-page .editorial-route,
+.egypt-trip-page .route-truth {
+  position: relative;
+  max-width: 1280px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.egypt-trip-page .editorial-heading {
+  margin-bottom: clamp(38px, 6vw, 76px);
+}
+
+.egypt-trip-page .editorial-kicker,
+.egypt-trip-page .editorial-route-label {
+  margin: 0 0 20px;
+  color: #e0b777;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.19em;
+  line-height: 1.6;
+  text-transform: uppercase;
+}
+
+.egypt-trip-page .editorial-heading h2 {
+  max-width: 1060px;
+  margin: 0 0 28px;
+  color: #fffaf0;
+  font-size: clamp(2.8rem, 7.3vw, 6.5rem);
+  letter-spacing: -0.045em;
+  line-height: 0.99;
+  text-wrap: balance;
+}
+
+.egypt-trip-page .editorial-heading > p:last-child {
+  max-width: 780px;
+  margin: 0;
+  color: rgba(245, 239, 229, 0.78);
+  font-size: clamp(17px, 1.55vw, 21px);
+  line-height: 1.8;
+}
+
+.egypt-trip-page .editorial-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.egypt-trip-page .editorial-card {
+  position: relative;
+  grid-column: span 4;
+  box-sizing: border-box;
+  min-width: 0;
+  min-height: 340px;
+  padding: clamp(24px, 3vw, 38px);
+  border: 1px solid rgba(238, 225, 203, 0.18);
+  background: rgba(255, 250, 240, 0.055);
+  transition:
+    transform 0.25s ease,
+    background-color 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.egypt-trip-page .editorial-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(226, 196, 145, 0.48);
+  background: rgba(255, 250, 240, 0.09);
+}
+
+.egypt-trip-page .editorial-number {
+  display: inline-block;
+  margin-bottom: 28px;
+  color: #e0b777;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 34px;
+  line-height: 1;
+}
+
+.egypt-trip-page .editorial-card-kicker {
+  margin: 0 0 14px;
+  color: #e0b777;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  line-height: 1.6;
+  text-transform: uppercase;
+}
+
+.egypt-trip-page .editorial-card h3 {
+  margin: 0 0 16px;
+  color: #fffaf0;
+  font-size: clamp(24px, 2.4vw, 32px);
+  line-height: 1.08;
+}
+
+.egypt-trip-page .editorial-card > p:not(.editorial-card-kicker) {
+  margin: 0 0 20px;
+  color: rgba(245, 239, 229, 0.78);
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.egypt-trip-page .editorial-source {
+  display: block;
+  width: fit-content;
+  margin-top: 10px;
+  color: #f0d7ae;
+  font-size: 12px;
+  line-height: 1.5;
+  text-decoration-color: rgba(240, 215, 174, 0.5);
+  text-underline-offset: 3px;
+}
+
+.egypt-trip-page .editorial-source:hover {
+  color: #fffaf0;
+  text-decoration-color: currentColor;
+}
+
+.egypt-trip-page .editorial-card-red-sea {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: 72px minmax(0, 0.9fr) minmax(0, 1.5fr);
+  gap: 6px 24px;
+  align-items: start;
+  min-height: 0;
+  border-color: transparent;
+  color: #172a2c;
+  background: linear-gradient(105deg, #d0aa70 0%, #ead5b0 100%);
+}
+
+.egypt-trip-page .editorial-card-red-sea .editorial-number {
+  grid-column: 1;
+  grid-row: 1 / 3;
+  color: #263d3d;
+}
+
+.egypt-trip-page .editorial-card-red-sea .editorial-card-kicker,
+.egypt-trip-page .editorial-card-red-sea h3 {
+  grid-column: 2;
+}
+
+.egypt-trip-page .editorial-card-red-sea .editorial-card-kicker {
+  grid-row: 1;
+  color: #4e4434;
+}
+
+.egypt-trip-page .editorial-card-red-sea h3 {
+  grid-row: 2;
+  color: #172a2c;
+}
+
+.egypt-trip-page .editorial-card-red-sea > p:not(.editorial-card-kicker) {
+  grid-column: 3;
+  grid-row: 1 / 3;
+  color: #3e413b;
+}
+
+.egypt-trip-page .editorial-route {
+  margin-top: clamp(54px, 8vw, 94px);
+}
+
+.egypt-trip-page .editorial-route ol {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.egypt-trip-page .editorial-route li {
+  min-width: 0;
+  padding-top: 15px;
+  border-top: 1px solid rgba(226, 196, 145, 0.52);
+  color: #fffaf0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(16px, 1.45vw, 20px);
+  line-height: 1.35;
+}
+
+.egypt-trip-page .editorial-route li span {
+  display: block;
+  margin-bottom: 9px;
+  color: #e0b777;
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  letter-spacing: 0.15em;
+}
+
+.egypt-trip-page .route-truth {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 4px 48px;
+  margin-top: clamp(54px, 8vw, 94px);
+  padding: clamp(28px, 4vw, 54px);
+  border-left: 3px solid #d5ad70;
+  background: rgba(255, 250, 240, 0.075);
+}
+
+.egypt-trip-page .route-truth .editorial-kicker {
+  grid-column: 1 / -1;
+  margin-bottom: 5px;
+}
+
+.egypt-trip-page .route-truth h3 {
+  margin: 0;
+  color: #fffaf0;
+  font-size: clamp(25px, 3.2vw, 42px);
+  line-height: 1.12;
+}
+
+.egypt-trip-page .route-truth > p:last-child {
+  margin: 0;
+  color: rgba(245, 239, 229, 0.8);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.egypt-trip-page .expert-note {
+  box-sizing: border-box;
+  margin: 28px 0 0;
+  padding: 21px 24px;
+  border-left: 3px solid var(--trip-gold);
+  background: #eee6d9;
+}
+
+.egypt-trip-page .expert-note-label {
+  display: block;
+  margin-bottom: 9px;
+  color: #78613f;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  line-height: 1.5;
+}
+
+.egypt-trip-page .text-image-fullcontent .expert-note p {
+  max-width: none;
+  margin: 0;
+  color: #49443d;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.egypt-trip-page .expert-note a {
+  color: #72552b;
+  font-weight: 600;
+  text-underline-offset: 2px;
+}
+
+.egypt-trip-page #egypt-expert-context,
+.egypt-trip-page .text-image-fullcontent,
+.egypt-trip-page .faq-section {
+  scroll-margin-top: 110px;
+}
+
+@media (max-width: 980px) {
+  .egypt-trip-page .editorial-card {
+    grid-column: span 6;
+  }
+
+  .egypt-trip-page .editorial-card-red-sea {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 760px) {
+  .egypt-trip-page .stage-big .hero-kicker {
+    margin-bottom: 15px;
+    font-size: 10px;
+    letter-spacing: 0.14em;
+  }
+
+  .egypt-trip-page .stage-big .hero-deck {
+    margin-top: 18px;
+    font-size: 16px;
+    line-height: 1.55;
+  }
+
+  .egypt-trip-page .stage-big h1 {
+    font-size: clamp(2.5rem, 10vw, 3.8rem);
+  }
+
+  .egypt-trip-page .egypt-editorial {
+    padding: 68px 20px;
+  }
+
+  .egypt-trip-page .editorial-heading {
+    margin-bottom: 36px;
+  }
+
+  .egypt-trip-page .editorial-heading h2 {
+    font-size: clamp(2.65rem, 12vw, 4.2rem);
+  }
+
+  .egypt-trip-page .editorial-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .egypt-trip-page .editorial-card,
+  .egypt-trip-page .editorial-card-red-sea {
+    display: block;
+    grid-column: auto;
+    min-height: 0;
+    padding: 25px 22px;
+  }
+
+  .egypt-trip-page .editorial-number {
+    margin-bottom: 20px;
+  }
+
+  .egypt-trip-page .editorial-route {
+    margin-top: 52px;
+  }
+
+  .egypt-trip-page .editorial-route ol {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    padding-left: 12px;
+    border-left: 1px solid rgba(226, 196, 145, 0.52);
+  }
+
+  .egypt-trip-page .editorial-route li {
+    padding: 0 0 19px 16px;
+    border: 0;
+  }
+
+  .egypt-trip-page .editorial-route li span {
+    display: inline-block;
+    width: 34px;
+    margin: 0 10px 0 0;
+  }
+
+  .egypt-trip-page .route-truth {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 15px;
+    margin-top: 52px;
+    padding: 25px 22px;
+  }
+
+  .egypt-trip-page .route-truth .editorial-kicker {
+    grid-column: auto;
+  }
+
+  .egypt-trip-page .expert-note {
+    margin-top: 20px;
+    padding: 18px;
+  }
+}
